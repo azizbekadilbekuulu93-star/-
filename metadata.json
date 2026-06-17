@@ -1,0 +1,6 @@
+{
+  "name": "Dent House - Заманбап Стоматология",
+  "description": "Дент Хоус жеке стоматологиялык клиникасынын онлайн жазылуу, баалар калькулятору жана социалдык тармактар (2GIS, Instagram, TikTok) интерактивдүү порталы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
